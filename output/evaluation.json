@@ -1,0 +1,38 @@
+{
+  "scores": {
+    "Head Position": 10,
+    "Footwork": 1,
+    "Swing Control": 9,
+    "Balance": 1,
+    "Follow-through": 6,
+    "Overall": 5.6
+  },
+  "front_side": "right",
+  "config": {
+    "target_fps": 24,
+    "target_width": 960,
+    "target_height": 540,
+    "front_side": "auto",
+    "thresholds": {
+      "front_elbow_min": 100,
+      "spine_lean_max": 18,
+      "head_over_knee_max_px": 30,
+      "front_foot_angle_max": 35
+    },
+    "score_weights": {
+      "Footwork": 0.2,
+      "Head Position": 0.25,
+      "Swing Control": 0.2,
+      "Balance": 0.2,
+      "Follow-through": 0.15
+    },
+    "savgol_window": 9,
+    "savgol_poly": 2,
+    "draw_skeleton": true,
+    "draw_metrics": true,
+    "show_feedback_cues": true,
+    "fail_silently": false,
+    "nocheck_certificate": true
+  },
+  "notes": "Heuristic evaluation; tune thresholds in config."
+}
